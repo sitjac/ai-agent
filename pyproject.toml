@@ -1,12 +1,13 @@
 [project]
 name = "ai-agent"
-version = "0.1.0"
-description = "A simple AI agent using Pydantic AI and Gemini model."
+version = "0.2.0"
+description = "A simple AI agent that can perform tasks and answer questions."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "pydantic-ai==0.0.24",
-    "socksio>=1.0.0",
+    "openai>=3.6.0",
+    "pydantic-ai==2.35.0",
+    "python-dotenv>=1.2.3",
 ]
 
 [dependency-groups]

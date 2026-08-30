@@ -11,3 +11,6 @@ wheels/
 
 # UV cache
 uv.lock
+
+# Secrets
+.env
