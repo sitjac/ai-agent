@@ -7,11 +7,12 @@ from pydantic_ai.providers.openai import OpenAIProvider
 
 load_dotenv()
 
+# OpenAI
 model = OpenAIChatModel(
-    model_name = os.environ["LLM_MODEL_ID"],
-    provider = OpenAIProvider(
-        base_url = os.environ["LLM_BASE_URL"],
-        api_key = os.environ["LLM_API_KEY"],
+    model_name=os.environ["LLM_MODEL_ID"],
+    provider=OpenAIProvider(
+        base_url=os.environ["LLM_BASE_URL"],
+        api_key=os.environ["LLM_API_KEY"],
     ),
 )
 
