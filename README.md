@@ -1,10 +1,18 @@
 # AI Agent
-This project is a simple AI agent built using the Pydantic AI library and Google's Gemini model. 
 
-The agent can process user's natural language queries and perform tasks based on the provided instructions via the Gemini API.
+How Python does AI Agent.
 
 ## References
-- [UV Tool](https://docs.astral.sh/uv)
-- [Pydantic AI Documentation](https://ai.pydantic.dev)
-- [Google API Key](https://aistudio.google.com/api-keys)
-- [Google Gemini Model](https://developers.generativeai.google/models/gemini)
+
+- [UV](https://docs.astral.sh/uv)
+- [Pydantic AI](https://ai.pydantic.dev)
+- [LangChain AI](https://github.com/langchain-ai)
+
+## Provider
+
+| Provider | API Key | Models |
+| :-- | :-- | :-- |
+| Anthropic | [API Keys](https://platform.claude.com/) | [Models](https://platform.claude.com/docs/en/about-claude/models/overview) |
+| Google | [API Keys](https://aistudio.google.com/api-keys) | [Models](https://ai.google.dev/gemini-api/docs/models) |
+| OpenAI | [API Keys](https://platform.openai.com/settings/organization/api-keys) | [Models](https://developers.openai.com/api/docs/models) |
+| DeepSeek | [API Keys](https://platform.deepseek.com/api_keys) | [Models](https://api-docs.deepseek.com/quick_start/pricing/) |

@@ -12,5 +12,3 @@ dependencies = [
 
 [dependency-groups]
 dev = []
-[project.scripts]
-ai = "ai:main"
