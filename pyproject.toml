@@ -12,3 +12,13 @@ dependencies = [
 
 [dependency-groups]
 dev = []
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+ash = "pydantic_demo.aishell:main"
